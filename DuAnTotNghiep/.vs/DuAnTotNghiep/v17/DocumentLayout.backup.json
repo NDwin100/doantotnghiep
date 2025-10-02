@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\datn1\\DuAnTotNghiep\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|f:\\datn1\\duantotnghiep\\appdata\\models\\chitietsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|solutionrelative:appdata\\models\\chitietsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\home\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\home\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\home\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\home\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\trangchu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\trangchu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\admin\\addanhtomausac.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\admin\\addanhtomausac.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\controllers\\trangchucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\controllers\\trangchucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\shared\\_layoutforadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\shared\\_layoutforadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\services\\quanlynguoidungservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\services\\quanlynguoidungservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\wwwroot\\thongke\\assets\\icon\\icofont\\fonts\\icofont.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\wwwroot\\thongke\\assets\\icon\\icofont\\fonts\\icofont.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\home\\shoppingcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\home\\shoppingcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\wwwroot\\css\\style.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\wwwroot\\css\\style.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\controllers\\loaispcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\controllers\\loaispcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\services\\khachhangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\services\\khachhangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|f:\\datn1\\duantotnghiep\\appdata\\migrations\\20231214153010_mahoamatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|solutionrelative:appdata\\migrations\\20231214153010_mahoamatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|f:\\datn1\\duantotnghiep\\appapi\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\controllers\\banhangtaiquaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\controllers\\banhangtaiquaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|f:\\datn1\\duantotnghiep\\appview\\views\\nhanvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\nhanvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|f:\\datn1\\duantotnghiep\\appdata\\models\\assignmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|solutionrelative:appdata\\models\\assignmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChiTietSanPham.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppData\\Models\\ChiTietSanPham.cs",
+              "RelativeDocumentMoniker": "AppData\\Models\\ChiTietSanPham.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppData\\Models\\ChiTietSanPham.cs",
+              "RelativeToolTip": "AppData\\Models\\ChiTietSanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:56:40.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAHoCAAAAAAAAAAAgwJQCAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T14:54:10.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductDetail.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\ProductDetail.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Home\\ProductDetail.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\ProductDetail.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Home\\ProductDetail.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T14:54:02.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HoaDonController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\HoaDonController.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Controllers\\HoaDonController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\HoaDonController.cs",
+              "RelativeToolTip": "AppAPI\\Controllers\\HoaDonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:44:59.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AppView\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AppView\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgDAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:22:20.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGgAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T03:48:04.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddAnhToMauSac.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Admin\\AddAnhToMauSac.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Admin\\AddAnhToMauSac.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Admin\\AddAnhToMauSac.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Admin\\AddAnhToMauSac.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T13:52:00.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\TrangChu\\Index.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\TrangChu\\Index.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\TrangChu\\Index.cshtml",
+              "RelativeToolTip": "AppView\\Views\\TrangChu\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T03:46:31.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Controllers\\GioHangController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "AppAPI\\Controllers\\GioHangController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T04:12:00.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shop.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\Shop.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Home\\Shop.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\Shop.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Home\\Shop.cshtml",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAgwKUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T03:36:26.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrangChuController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\TrangChuController.cs",
+              "RelativeDocumentMoniker": "AppView\\Controllers\\TrangChuController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\TrangChuController.cs",
+              "RelativeToolTip": "AppView\\Controllers\\TrangChuController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAswG8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:35:14.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Controllers\\SanPhamController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "AppAPI\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwOgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:44:26.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LayoutForAdmin.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Shared\\_LayoutForAdmin.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Shared\\_LayoutForAdmin.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Shared\\_LayoutForAdmin.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Shared\\_LayoutForAdmin.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAADcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T05:39:56.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "icofont.svg",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\wwwroot\\ThongKe\\assets\\icon\\icofont\\fonts\\icofont.svg",
+              "RelativeDocumentMoniker": "AppView\\wwwroot\\ThongKe\\assets\\icon\\icofont\\fonts\\icofont.svg",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\wwwroot\\ThongKe\\assets\\icon\\icofont\\fonts\\icofont.svg",
+              "RelativeToolTip": "AppView\\wwwroot\\ThongKe\\assets\\icon\\icofont\\fonts\\icofont.svg",
+              "ViewState": "AgIAAJEEAAAAAAAAAAAAAKwEAAAbAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQKSURBVDhPrVRbTCNVGP5OOzO9TKEWSrGUttpdpV2ua7ioaDa7ullcdVe8rHFNjPFBY4hGY0wIJprw5ItmCdEXL/FRE4MQsw9LiCthIcFFxA3hFiEsLQUKpaW03XZmOuOZaQsY9W2/5J/zz3/55j///OfgrkJRFFJQD9DX13elrq7uXVWnfk2KugpZlpHJZJBKpYa6u7u7gsFgWHP8HyjhHE2Sc7ncf4okSfLMzIw8NTUl9/f3/xgIBGoKqRr0hfUAHR0dXW1tbXaZFiQJccjpWyDJbyBsfQ9x46oW81dIRHNLG0wmk4/juOr19fVbUQrV9w9CrvVl4m9s7VpIG\u002BxL6\u002BMolb6EaesrSOFhgNRAVtyQIhMIbgPeB1ths9kYs9l8vKyszD0/P39jnyJPSAj4hy7YPE\u002B/\u002BUmJ0/NkS4DlzlRegXXzGmZWmvBT4j0sGy6jvvE85O05JEUeN6ZXMT09jUQioafEgdHR0R/i8XiYUfmMdees3ovvfPhEc/VbL9Qvm5vljxBdTGM81YMl33MICiZMLG8iJa7iRUct/I3HUA0HBEGAxWLB7OysVpcKnfpwdLzd3haoePVS7WRpS/oDsjeTwTrpRbqiE2wK4EUJnvuqcHM7h7HY/SAlHtjt5XA6nbBardDr9QdToBF6nZbOZ/1z5Q3i52RnSoS54TvUP9yJSyedeKXBjuTGNmycAYQ3YSrKYiejpVFQkiOjpULb8omK\u002BOOPWL81JVeM\u002BEL8GKFfWYjSn/Qn0GDQucsxKGd0YDkWK9tZxPYFVJUaVS7a/8MZVcFUORnu9YZr1ezaMrmu\u002B1ThW84Sn0IrKATlSRWIdwTaMxFZSYKk2jS36skTFkmZ0ILnYmzlZ8Nk8g1lzn0u99vEor6p0kwUeiLUIJVQTSR0MF202ka3BQ4Lp9nydHnCIhglEX5p67Yrez13GmJKYXgTq2v32clJFw\u002BrkUEiI2JyNYa1WFrNhNtmhoXaDzkOyVQwmVCmPZYy/DK\u002ByZzwMHFvpc9FhjfSGF7agkK3yHAMcpZyxHJm7EZ28ZSOgKVShFb/kQp10h4xne/JXg5v7ny2OLcSvb2xrwh8CeicgBx/AFmXFxF6h0QiUfiMEp6pqwSnL/7lf0Pf8xocp\u002B6N\u002BW6OL4x5nayYjIv\u002BRFLmQ5E9RHfiuBPdBbu/h9p7GLx/\u002BhjKeNo/erK02mhlhOpra2sYHBz8mp6asJ7O62R4E2cC3NYpV2Rs1lndaD776GN\u002BB5tDjZVBaxWPC7UOPN9UBSOrTVl\u002Bn4VdE52OEgYxNDSkEeatR9Db2zumXl\u002BiKBZEkEUhL/SoFSR7sKoxIyMjstvtblHzC588BG3w7wMDA\u002B0FXRP1Ui02vmgrigpa2R902dVe7i6AvwHcTSP/8z9AyQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-09-20T04:21:02.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuanLyNguoiDungService.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Services\\QuanLyNguoiDungService.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Services\\QuanLyNguoiDungService.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Services\\QuanLyNguoiDungService.cs",
+              "RelativeToolTip": "AppAPI\\Services\\QuanLyNguoiDungService.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAADwvwcBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:30:16.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CheckOut.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\CheckOut.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Home\\CheckOut.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\CheckOut.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Home\\CheckOut.cshtml",
+              "ViewState": "AgIAAOcBAAAAAAAAAAAgwP8BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:14:34.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ShoppingCart.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\ShoppingCart.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Home\\ShoppingCart.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\ShoppingCart.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Home\\ShoppingCart.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAKIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:21:06.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "style.css",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "AppView\\wwwroot\\css\\style.css",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "AppView\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAANwOAAAAAAAAAAAnwPUOAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-20T04:21:16.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "style.css.map",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\wwwroot\\css\\style.css.map",
+              "RelativeDocumentMoniker": "AppView\\wwwroot\\css\\style.css.map",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\wwwroot\\css\\style.css.map",
+              "RelativeToolTip": "AppView\\wwwroot\\css\\style.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAB1AQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-20T04:21:28.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoaiSPController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\LoaiSPController.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Controllers\\LoaiSPController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\LoaiSPController.cs",
+              "RelativeToolTip": "AppAPI\\Controllers\\LoaiSPController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T03:41:23.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "AppView\\Controllers\\KhachHangController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "AppView\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T03:40:37.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20231214153010_MaHoaMatKhau.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppData\\Migrations\\20231214153010_MaHoaMatKhau.cs",
+              "RelativeDocumentMoniker": "AppData\\Migrations\\20231214153010_MaHoaMatKhau.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppData\\Migrations\\20231214153010_MaHoaMatKhau.cs",
+              "RelativeToolTip": "AppData\\Migrations\\20231214153010_MaHoaMatKhau.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:52:42.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BanHangTaiQuayController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\BanHangTaiQuayController.cs",
+              "RelativeDocumentMoniker": "AppView\\Controllers\\BanHangTaiQuayController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\BanHangTaiQuayController.cs",
+              "RelativeToolTip": "AppView\\Controllers\\BanHangTaiQuayController.cs",
+              "ViewState": "AgIAAL0BAAAAAAAAAAAuwNsBAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:28:23.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Controllers\\KhachHangController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "AppAPI\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAswHIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:00:40.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "KhachHangService.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Services\\KhachHangService.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Services\\KhachHangService.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Services\\KhachHangService.cs",
+              "RelativeToolTip": "AppAPI\\Services\\KhachHangService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:01:42.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "AppView\\Controllers\\NhanVienController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "AppView\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAUBAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:16:55.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Controllers\\NhanVienController.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "AppAPI\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:16:12.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AppAPI\\appsettings.json",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppAPI\\appsettings.json",
+              "RelativeToolTip": "AppAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T15:02:45.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\NhanVien\\Create.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\NhanVien\\Create.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\NhanVien\\Create.cshtml",
+              "RelativeToolTip": "AppView\\Views\\NhanVien\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAADwvzwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:19:39.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Home\\Login.cshtml",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppView\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:21:47.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AssignmentDBContext.cs",
+              "DocumentMoniker": "F:\\datn1\\DuAnTotNghiep\\AppData\\Models\\AssignmentDBContext.cs",
+              "RelativeDocumentMoniker": "AppData\\Models\\AssignmentDBContext.cs",
+              "ToolTip": "F:\\datn1\\DuAnTotNghiep\\AppData\\Models\\AssignmentDBContext.cs",
+              "RelativeToolTip": "AppData\\Models\\AssignmentDBContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:02:02.045Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
